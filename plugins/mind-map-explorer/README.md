@@ -42,19 +42,9 @@ Explore and Ask work when the map is published as a Claude artifact on claude.ai
 
 Ask Claude: *"Make a mind map of the water cycle on Pacific islands"*, or run `/mind-map-explorer <topic>`.
 
-## Repository layout
+## Source
 
-```
-.claude-plugin/marketplace.json          Claude Code marketplace catalog
-plugins/mind-map-explorer/
-  .claude-plugin/plugin.json             Plugin manifest
-  .claude-plugin/icon.png                Plugin icon
-  skills/mind-map-explorer/
-    SKILL.md                             Instructions Claude follows
-    references/template.md               Page template (HTML in a code block)
-    references/build-script.md           Python build script (in a code block)
-    examples/3-idiots.json               Worked example
-```
+The full source, screenshots and release downloads are on GitHub: https://github.com/khurshidgufran/mind-map-explorer
 
 ## License
 

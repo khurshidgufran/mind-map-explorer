@@ -2,7 +2,7 @@
 
 A Claude skill by **Gufran Khurshid** that builds interactive, emoji-labelled mind maps for any topic: a film, a book, a science subject, a project or an event.
 
-![Mind map of the water cycle on remote Pacific islands](https://raw.githubusercontent.com/khurshidgufran/mind-map-explorer/main/docs/screenshots/overview.png)
+![Mind map of the water cycle on remote Pacific islands](docs/screenshots/overview.png)
 
 ## What you get
 
@@ -19,16 +19,16 @@ Explore and Ask work when the map is published as a Claude artifact on claude.ai
 
 **Details panel:** tap any node to see its properties, summary and a detailed description, ask Claude a question about it, or explore deeper.
 
-![Details panel open on the Freshwater lens node](https://raw.githubusercontent.com/khurshidgufran/mind-map-explorer/main/docs/screenshots/details-panel.png)
+![Details panel open on the Freshwater lens node](docs/screenshots/details-panel.png)
 
 **Dark mode and branch filters:** the 3 Idiots example, filtered to its Characters branch.
 
-![3 Idiots mind map in dark mode, filtered to Characters](https://raw.githubusercontent.com/khurshidgufran/mind-map-explorer/main/docs/screenshots/dark-mode-filter.png)
+![3 Idiots mind map in dark mode, filtered to Characters](docs/screenshots/dark-mode-filter.png)
 
 ## Install
 
 ### Claude (claude.ai, desktop and mobile apps)
-1. Download `mind-map-explorer.zip` from the [Releases](https://github.com/khurshidgufran/mind-map-explorer/releases) page.
+1. Download `mind-map-explorer.zip` from the [Releases](../../releases) page.
 2. Open **Customize > Skills**, click **+**, then **Create skill > Upload a skill**.
 3. Upload the ZIP and switch the skill on.
 
@@ -42,9 +42,20 @@ Explore and Ask work when the map is published as a Claude artifact on claude.ai
 
 Ask Claude: *"Make a mind map of the water cycle on Pacific islands"*, or run `/mind-map-explorer <topic>`.
 
-## Source
+## Repository layout
 
-The full source, screenshots and release downloads are on GitHub: https://github.com/khurshidgufran/mind-map-explorer
+```
+docs/screenshots/                        Images used in this README
+.claude-plugin/marketplace.json          Claude Code marketplace catalog
+plugins/mind-map-explorer/
+  .claude-plugin/plugin.json             Plugin manifest
+  .claude-plugin/icon.png                Plugin icon
+  skills/mind-map-explorer/
+    SKILL.md                             Instructions Claude follows
+    references/template.md               Page template (HTML in a code block)
+    references/build-script.md           Python build script (in a code block)
+    examples/3-idiots.json               Worked example
+```
 
 ## License
 
