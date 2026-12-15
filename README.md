@@ -36,10 +36,11 @@ Ask Claude: *"Make a mind map of the water cycle on Pacific islands"*, or run `/
 .claude-plugin/marketplace.json          Claude Code marketplace catalog
 plugins/mind-map-explorer/
   .claude-plugin/plugin.json             Plugin manifest
+  .claude-plugin/icon.png                Plugin icon
   skills/mind-map-explorer/
     SKILL.md                             Instructions Claude follows
-    assets/template.html                 Page template
-    scripts/build.py                     Builds a page from a JSON spec
+    references/template.md               Page template (HTML in a code block)
+    references/build-script.md           Python build script (in a code block)
     examples/3-idiots.json               Worked example
 ```
 

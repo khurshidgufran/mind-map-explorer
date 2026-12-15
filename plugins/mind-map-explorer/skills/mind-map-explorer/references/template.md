@@ -1,3 +1,18 @@
+# Page template
+
+This is the HTML page that `build.py` fills in. The build script reads the code block below directly, so edit it only to change how every mind map looks or behaves, and keep the `{{PLACEHOLDER}}` markers intact.
+
+Placeholders filled by the build script:
+
+- `{{TITLE}}`: the page title
+- `{{SEARCH}}`: the page description for search
+- `{{HEADING}}`: the heading shown at the top
+- `{{ARIA}}`: the accessible label for the map
+- `{{BRANCH_VARS}}`: one CSS colour variable for each branch
+- `{{FILTER_BUTTONS}}`: one filter button for each branch
+- `{{CONFIG}}`: the map's data and settings as JSON
+
+````html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -304,3 +319,4 @@ document.fonts.ready.then(()=>{measure();gn.selectAll("*").remove();gl.selectAll
 </script>
 </body>
 </html>
+````

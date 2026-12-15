@@ -9,7 +9,7 @@ metadata:
 
 Author: Gufran Khurshid
 
-This skill makes a single HTML page: a two-sided mind map with the topic in the centre and 2–6 colour-coded branches. You write the content as a JSON spec, and `scripts/build.py` turns it into the finished page using `assets/template.html`. Don't hand-edit the template for each map.
+This skill makes a single HTML page: a two-sided mind map with the topic in the centre and 2–6 colour-coded branches. You write the content as a JSON spec, and a small Python build script turns it into the finished page. The script is in `references/build-script.md` and the page template is in `references/template.md`. Don't hand-edit the template for each map.
 
 What the page does, with no extra code from you:
 - **Map:** each node is a pill with an emoji and a short name. Branches open and close with ➕/➖ badges, and the canvas pans and zooms.
@@ -27,7 +27,11 @@ What the page does, with no extra code from you:
    - Each branch has 2–5 children, and the whole map is 2–4 levels deep. Aim for about 30–60 nodes, because users grow the rest live.
    - Put roughly equal weight on the left and right sides.
 3. **Write the spec** in the format below. Every node needs an emoji, a name of 40 characters or fewer (2–5 words is best), and a one-sentence summary `t`. Give most nodes a detail `x` of 2–4 sentences. Use `p` for real properties, such as an actor, a date, a formula or an owner.
-4. **Build:** `python3 scripts/build.py spec.json out.html`. If it reports problems, fix the spec and run it again.
+4. **Build:**
+   1. Read `references/build-script.md` and save its Python code block, unchanged, as `build.py` in your working folder.
+   2. Save the spec as `spec.json` in the same folder.
+   3. Run `python3 build.py --skill-dir <skill base directory> spec.json out.html`. Use the base directory shown when this skill loaded; the script reads the template from it.
+   4. If it reports problems, fix the spec and run it again.
 5. **Check it if you can.** Open the page in a headless browser, for example Playwright. Click Expand all and look for overlaps or errors. d3 loads from cdnjs, so offline you may need to point that request at a local copy (`npm i d3@7.8.5`).
 6. **Deliver it:**
    - **Artifact tool available (claude.ai):** publish `out.html` as an artifact. Then declare the `sample` capability (`{"sample": {}}`) so ✨ explore and Ask work. If explore or ask is used without it, the page shows a message saying Claude isn't available.

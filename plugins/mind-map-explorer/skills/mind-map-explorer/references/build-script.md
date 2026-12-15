@@ -1,13 +1,27 @@
-#!/usr/bin/env python3
+# Build script
+
+This Python script turns a JSON spec into a finished mind map page. It needs only the Python standard library.
+
+To use it, save the code block below in your own working folder as `build.py`. Then run it with the skill's base directory (shown when the skill loads), your spec and the output file name:
+
+```text
+python3 build.py --skill-dir <skill base directory> spec.json out.html
+```
+
+It reads the page template from this skill's `references/template.md`, checks the spec and writes the page. If the spec has problems, it lists them and stops without writing anything.
+
+```python
 """Build an interactive mind map page from a JSON spec.
 
 Author: Gufran Khurshid
 
-Usage: python3 build.py spec.json out.html
+Usage: python3 build.py --skill-dir SKILL_DIR spec.json out.html
 
-Checks the spec, fills assets/template.html and writes one self-contained
-HTML page (d3 loads from cdnjs). Exits non-zero with a list of problems if
-the spec is invalid.
+SKILL_DIR is the mind-map-explorer skill's base directory. The page template
+is read from the HTML code block in SKILL_DIR/references/template.md. The
+script checks the spec, fills the template and writes one self-contained HTML
+page (d3 loads from cdnjs). It exits non-zero with a list of problems if the
+spec is invalid.
 """
 import html
 import json
@@ -15,7 +29,17 @@ import re
 import sys
 from pathlib import Path
 
-TEMPLATE = Path(__file__).resolve().parent.parent / "assets" / "template.html"
+
+
+def load_template(skill_dir):
+    """Return the HTML page template from the skill's references/template.md."""
+    md = Path(skill_dir).expanduser() / "references" / "template.md"
+    if not md.is_file():
+        fail([f"template not found at {md}; pass --skill-dir with the skill's base directory"])
+    m = re.search(r"^````html\n(.*?)\n````$", md.read_text(encoding="utf-8"), re.S | re.M)
+    if not m:
+        fail([f"no ````html code block found in {md}"])
+    return m.group(1) + "\n"
 
 # Light / dark colour pairs used when a branch gives no colour.
 PALETTE = [
@@ -70,10 +94,13 @@ def check_node(node, path, problems, counter, depth):
 
 
 def main():
-    if len(sys.argv) != 3:
+    args = sys.argv[1:]
+    if len(args) != 4 or args[0] != "--skill-dir":
         print(__doc__)
         sys.exit(2)
-    spec = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    skill_dir, spec_path, out_path = args[1], args[2], args[3]
+    template = load_template(skill_dir)
+    spec = json.loads(Path(spec_path).read_text(encoding="utf-8"))
     problems = []
 
     for key in ("title", "heading", "topic", "root", "branches"):
@@ -146,7 +173,7 @@ def main():
         "Claude to grow new child nodes, and a question box asks Claude about any node."
     )
 
-    out = TEMPLATE.read_text(encoding="utf-8")
+    out = template
     for ph, val in {
         "{{TITLE}}": esc(spec["title"]),
         "{{SEARCH}}": esc(search)[:600],
@@ -159,9 +186,10 @@ def main():
         if ph not in out:
             fail([f"template is missing placeholder {ph}"])
         out = out.replace(ph, val)
-    Path(sys.argv[2]).write_text(out, encoding="utf-8")
-    print(f"Wrote {sys.argv[2]}: {counter[0]} nodes in {len(branches)} branches.")
+    Path(out_path).write_text(out, encoding="utf-8")
+    print(f"Wrote {out_path}: {counter[0]} nodes in {len(branches)} branches.")
 
 
 if __name__ == "__main__":
     main()
+```
