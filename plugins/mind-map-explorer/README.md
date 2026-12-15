@@ -2,6 +2,8 @@
 
 A Claude skill by **Gufran Khurshid** that builds interactive, emoji-labelled mind maps for any topic: a film, a book, a science subject, a project or an event.
 
+![Mind map of the water cycle on remote Pacific islands](https://raw.githubusercontent.com/khurshidgufran/mind-map-explorer/main/docs/screenshots/overview.png)
+
 ## What you get
 
 - Two-sided mind map with colour-coded branches that expand and collapse
@@ -12,6 +14,16 @@ A Claude skill by **Gufran Khurshid** that builds interactive, emoji-labelled mi
 - Light and dark mode, pan and zoom
 
 Explore and Ask work when the map is published as a Claude artifact on claude.ai. The map itself works anywhere.
+
+## Screenshots
+
+**Details panel:** tap any node to see its properties, summary and a detailed description, ask Claude a question about it, or explore deeper.
+
+![Details panel open on the Freshwater lens node](https://raw.githubusercontent.com/khurshidgufran/mind-map-explorer/main/docs/screenshots/details-panel.png)
+
+**Dark mode and branch filters:** the 3 Idiots example, filtered to its Characters branch.
+
+![3 Idiots mind map in dark mode, filtered to Characters](https://raw.githubusercontent.com/khurshidgufran/mind-map-explorer/main/docs/screenshots/dark-mode-filter.png)
 
 ## Install
 
