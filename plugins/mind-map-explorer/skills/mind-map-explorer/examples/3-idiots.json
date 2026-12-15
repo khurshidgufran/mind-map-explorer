@@ -1,0 +1,417 @@
+{
+ "title": "3 Idiots mind map",
+ "heading": "🎓 3 Idiots: chase excellence",
+ "topic": "the 2009 Hindi film \"3 Idiots\", directed by Rajkumar Hirani",
+ "angles": "specific scenes, character motivations, paraphrased dialogue, real-world context about Indian education, production or reception facts, or interpretations",
+ "search": "An interactive mind map of the Bollywood film 3 Idiots covering its characters, dual timelines, core themes and key symbols, with collapsible branches, a details panel and on-demand exploration with Claude.",
+ "root": {
+  "e": "🎓",
+  "n": "3 Idiots: Chase excellence",
+  "t": "Rajkumar Hirani's 2009 comedy-drama about three engineering friends and the education system that tries to crush them.",
+  "x": "Released in 2009 and directed by Rajkumar Hirani, the film is loosely inspired by Chetan Bhagat's novel Five Point Someone. Farhan and Raju search for their missing college friend Rancho, and the story keeps cutting back to their years at the Imperial College of Engineering. It became one of the most successful Indian films of its time and is still quoted in debates about education."
+ },
+ "branches": [
+  {
+   "k": "themes",
+   "label": "Themes",
+   "e": "💡",
+   "color": [
+    "#2f6fb5",
+    "#7db3ec"
+   ],
+   "side": "right",
+   "node": {
+    "e": "💡",
+    "n": "Core themes",
+    "t": "The ideas the film argues for.",
+    "x": "The film is a comedy with a message. It takes on a system that ranks students by marks, rewards memorisation and pushes young people into careers chosen by others. Each theme is carried by at least one character's journey.",
+    "c": [
+     {
+      "e": "📚",
+      "n": "Understanding vs rote",
+      "t": "Real learning means grasping ideas, not memorising answers.",
+      "x": "Rancho believes students should study to understand, not just to pass. The film keeps setting his curiosity against Chatur's cramming, and shows the system rewarding the wrong one until real problems expose the difference.",
+      "c": [
+       {
+        "e": "⚙️",
+        "n": "Machine definition scene",
+        "t": "Rancho explains a machine in plain words and is thrown out, while Chatur's word-for-word textbook definition is praised.",
+        "x": "Asked to define a machine, Rancho gives a simple, practical answer and is sent out for not reciting the textbook. He later turns the tables on the professor to show how useless a crammed definition is without understanding."
+       },
+       {
+        "e": "🎤",
+        "n": "Chatur's memorised speech",
+        "t": "Chatur learns a Hindi speech by heart without understanding it, so he never notices when two words are swapped.",
+        "x": "Chatur barely understands Hindi but memorises a formal speech for a Teachers' Day function. Rancho quietly swaps a couple of words in the script, and Chatur recites the altered speech word for word in front of the guests without noticing. It's the film's best-known jab at rote learning."
+       },
+       {
+        "e": "📖",
+        "n": "Books aren't the goal",
+        "t": "Rancho argues that marks and textbooks should serve curiosity, not replace it.",
+        "x": "Rancho reads widely and tinkers constantly, treating knowledge as something to use. He tells his friends that if they chase real ability, success will come on its own."
+       }
+      ]
+     },
+     {
+      "e": "❤️",
+      "n": "Passion vs conditioning",
+      "t": "Doing what you love instead of what you were told to love.",
+      "x": "Many characters are living out someone else's plan. The film argues that a career built on real interest leads to a better life than one chosen for status or salary.",
+      "c": [
+       {
+        "e": "📸",
+        "n": "Farhan's wildlife photography",
+        "t": "Farhan was declared an engineer at birth but really wants to photograph wildlife.",
+        "x": "Farhan's father decided he would be an engineer the day he was born. Farhan secretly loves wildlife photography and idolises the photographer Andre Istvan."
+       },
+       {
+        "e": "✉️",
+        "n": "Letter to Andre Istvan",
+        "t": "Rancho secretly mails Farhan's letter to the photographer he admires, and an offer comes back.",
+        "x": "Farhan writes to Istvan but never sends the letter. Rancho posts it for him, and Istvan replies with an offer to work together."
+       },
+       {
+        "e": "👨‍👩‍👦",
+        "n": "Defying parental expectations",
+        "t": "Farhan finally tells his father the truth, and his father lets him follow his dream.",
+        "x": "Farhan finally tells his father he wants to be a photographer, not an engineer. After an emotional conversation his father accepts it, which is one of the film's most moving moments."
+       }
+      ]
+     },
+     {
+      "e": "😰",
+      "n": "Fear and pressure",
+      "t": "How fear of failure and pressure from the system harm students.",
+      "x": "The film shows how fear of failure, family expectations and harsh institutions weigh on students. It treats this seriously, even inside a comedy.",
+      "c": [
+       {
+        "e": "💔",
+        "n": "Joy Lobo's tragedy",
+        "t": "Under crushing pressure from the institute, a gifted student takes his own life, and the film shows the human cost of the system.",
+        "x": "Joy is building a drone for his final project. When his father falls ill and he can't finish in time, Virus refuses an extension and Joy is told he won't graduate. Joy's death follows, and Rancho holds the director's attitude responsible."
+       },
+       {
+        "e": "💍",
+        "n": "Raju's lucky rings",
+        "t": "Raju wears a ring on almost every finger. Superstition stands in for confidence.",
+        "x": "Raju comes from a poor family with a sick father and leans on rings, prayers and rituals to ward off failure. Rancho tells him fear is the thing really holding him back."
+       },
+       {
+        "e": "💼",
+        "n": "Raju's honest interview",
+        "t": "Raju gets over his fear and gets the job by being completely honest.",
+        "x": "After recovering from his fall, Raju walks into a corporate job interview without fear and answers with complete honesty. The panel is won over and he gets the job."
+       }
+      ]
+     },
+     {
+      "e": "🏆",
+      "n": "Excellence over success",
+      "t": "Chase excellence, and success will follow on its own.",
+      "x": "This is the film's central idea: pursue excellence and real skill, and success will follow. Chatur chases success directly and ends up wanting a deal with the man he once mocked.",
+      "c": [
+       {
+        "e": "🧪",
+        "n": "Wangdu's patents",
+        "t": "The real Rancho becomes a scientist with hundreds of patents without ever chasing a degree.",
+        "x": "Phunsukh Wangdu is a famous scientist and inventor with hundreds of patents. Chatur, now a businessman, is desperate to land a deal with him without knowing who he really is."
+       }
+      ]
+     },
+     {
+      "e": "🤝",
+      "n": "Friendship",
+      "t": "Loyalty that lasts a decade, and the film's joke that a friend topping the class hurts more than a friend failing.",
+      "x": "Friendship holds the story together across ten years. The film jokes that it hurts when a friend fails, but it hurts even more when a friend comes first.",
+      "c": [
+       {
+        "e": "🚗",
+        "n": "Ten-year search",
+        "t": "Farhan and Raju drop everything to find Rancho.",
+        "x": "Farhan and Raju drop everything to find Rancho after Chatur returns to settle their old bet. The search drives the present-day storyline."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "k": "timelines",
+   "label": "Timelines",
+   "e": "⏳",
+   "color": [
+    "#1d8a52",
+    "#5fd394"
+   ],
+   "side": "right",
+   "node": {
+    "e": "⏳",
+    "n": "Dual timelines",
+    "t": "A present-day road trip framing college flashbacks.",
+    "x": "Farhan narrates the story. The present-day road trip frames flashbacks to college, and the two threads meet in the final reveal.",
+    "c": [
+     {
+      "e": "🚗",
+      "n": "Present-day road trip",
+      "t": "Ten years later, the hunt for the missing Rancho.",
+      "x": "Chatur turns up on the day of the bet, and the friends set off across north India to find Rancho, uncovering secrets along the way.",
+      "c": [
+       {
+        "e": "🗼",
+        "n": "Water tower bet",
+        "t": "Chatur calls the friends back to campus to settle his ten-year bet with Rancho.",
+        "x": "Ten years earlier, Chatur bet Rancho he would be more successful in a decade. He comes back to the college water tower on the agreed day to settle it."
+       },
+       {
+        "e": "✈️",
+        "n": "Farhan's fake heart attack",
+        "t": "Farhan fakes a medical emergency to get off his flight and join the search.",
+        "x": "When Farhan hears Rancho may have been found, he fakes chest pains so his plane returns to the gate and he can join the search."
+       },
+       {
+        "e": "🏡",
+        "n": "Shimla proxy",
+        "t": "At Rancho's mansion they meet a different Ranchoddas, and the identity mystery deepens.",
+        "x": "They track Rancho to a wealthy family's house in Shimla but find a different man called Ranchoddas. They learn their friend was a gardener's son who studied under the rich son's name so the family could get a degree."
+       },
+       {
+        "e": "💒",
+        "n": "Manali wedding",
+        "t": "They pull Pia away from her wedding to the price-tag-obsessed Suhas.",
+        "x": "Pia is about to marry Suhas, who cares about the price of everything. The friends interrupt the wedding and she leaves with them to find Rancho."
+       },
+       {
+        "e": "🏔️",
+        "n": "Ladakh reveal",
+        "t": "By a lake in Ladakh, Rancho is found teaching children.",
+        "x": "In Ladakh they find Rancho running a school full of inventions for village children. He turns out to be Phunsukh Wangdu, the very scientist Chatur is chasing."
+       }
+      ]
+     },
+     {
+      "e": "🏫",
+      "n": "College flashbacks (ICE)",
+      "t": "Life at the Imperial College of Engineering.",
+      "x": "Farhan's memories of the Imperial College of Engineering run from the first day to graduation, and each one adds to the film's argument.",
+      "c": [
+       {
+        "e": "⚡",
+        "n": "Ragging on day one",
+        "t": "Rancho stops a senior's ragging with a spoon, a wire and a small electric shock.",
+        "x": "Seniors haze the new students. Rancho refuses to go along with it and uses a spoon wired to a current to give a senior a mild shock, showing from day one that he thinks differently."
+       },
+       {
+        "e": "🍻",
+        "n": "Exam paper theft",
+        "t": "A night break-in to get the final exam paper.",
+        "x": "The friends sneak into the director's office at night to get the final exam paper. They're caught, and Virus decides to throw them out of college, which sets up the film's climax."
+       },
+       {
+        "e": "🪟",
+        "n": "Raju's leap",
+        "t": "Cornered by Virus, Raju jumps from a window. He survives and recovers as his friends rally around him.",
+        "x": "Virus forces Raju to choose between betraying Rancho and being expelled. Unable to do either, Raju jumps from a window and is badly injured. His friends care for him until he recovers."
+       },
+       {
+        "e": "🌧️",
+        "n": "Storm delivery",
+        "t": "In a blackout during a storm, Rancho helps deliver Virus's grandchild with improvised engineering.",
+        "x": "During a storm and a power cut, Virus's elder daughter Mona goes into labour and can't get to a hospital. With Pia guiding them over a video call, Rancho improvises equipment, including a vacuum cleaner, and delivers the baby."
+       },
+       {
+        "e": "🎓",
+        "n": "Graduation and vanishing",
+        "t": "Rancho graduates, then disappears from his friends' lives.",
+        "x": "After graduation Rancho disappears and cuts off contact with his friends. Why he left only becomes clear in Shimla."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "k": "characters",
+   "label": "Characters",
+   "e": "🎭",
+   "color": [
+    "#6c55c9",
+    "#b3a4f5"
+   ],
+   "side": "left",
+   "node": {
+    "e": "🎭",
+    "n": "Character archetypes",
+    "t": "Who's who, and what each one stands for.",
+    "x": "Each main character stands for an attitude to learning and life: the free thinker, the conformist, the fearful and the system itself.",
+    "c": [
+     {
+      "e": "👬",
+      "n": "The catalyst and the trio",
+      "t": "Three friends, three different relationships with fear.",
+      "x": "Rancho changes his friends by example, and Farhan and Raju each learn to face their own particular fear.",
+      "c": [
+       {
+        "e": "🤓",
+        "n": "Rancho / Phunsukh Wangdu",
+        "t": "Curious, fearless and kind. He studied under another man's name as a proxy. Played by Aamir Khan.",
+        "x": "A gardener's son who went to college as Ranchoddas Shamaldas Chanchad on behalf of his employer's son. His real name is Phunsukh Wangdu. He questions everything, helps everyone and wants nothing from a degree except knowledge.",
+        "p": {
+         "Played by": "Aamir Khan"
+        }
+       },
+       {
+        "e": "📸",
+        "n": "Farhan Qureshi",
+        "t": "The narrator. An engineer by order, a photographer at heart. Played by R. Madhavan.",
+        "x": "The narrator. Gentle and a bit lost, he studies engineering only to please his father, until Rancho nudges him toward photography.",
+        "p": {
+         "Played by": "R. Madhavan"
+        }
+       },
+       {
+        "e": "🙏",
+        "n": "Raju Rastogi",
+        "t": "Weighed down by a poor family and a sick father, he's ruled by fear until he isn't. Played by Sharman Joshi.",
+        "x": "Weighed down by poverty, a paralysed father and his family's hopes, Raju is ruled by fear and superstition. His fall and recovery turn him into someone who can face the world honestly.",
+        "p": {
+         "Played by": "Sharman Joshi"
+        }
+       }
+      ]
+     },
+     {
+      "e": "⚖️",
+      "n": "System and foils",
+      "t": "The people who stand for the rules the trio push against.",
+      "x": "These characters represent the establishment or orbit it, and they test the trio's values.",
+      "c": [
+       {
+        "e": "🦠",
+        "n": "Dr Viru 'Virus' Sahastrabuddhe",
+        "t": "The rigid director who believes life is a race. He's known for power naps and his prized astronaut pen. Played by Boman Irani.",
+        "x": "The director of ICE, a rigid man who sees life as a race and students as competitors. His nickname is a play on his name, Viru. The storm delivery finally earns him respect for Rancho.",
+        "p": {
+         "Played by": "Boman Irani"
+        }
+       },
+       {
+        "e": "🤖",
+        "n": "Chatur 'Silencer' Ramalingam",
+        "t": "The ultimate rote learner who measures success by money and status. Played by Omi Vaidya.",
+        "x": "A student who memorises everything and believes success means money, status and a big house. The nickname comes from his silent but deadly flatulence.",
+        "p": {
+         "Played by": "Omi Vaidya"
+        }
+       },
+       {
+        "e": "🩺",
+        "n": "Pia Sahastrabuddhe",
+        "t": "A medical student, Virus's daughter and Rancho's love interest. Played by Kareena Kapoor.",
+        "x": "Virus's younger daughter, a medical student. She is drawn to Rancho's honesty and eventually walks out of her own wedding to find him.",
+        "p": {
+         "Played by": "Kareena Kapoor"
+        }
+       },
+       {
+        "e": "📏",
+        "n": "Millimeter",
+        "t": "A quick-witted campus helper boy who later works with Wangdu and calls himself Centimeter.",
+        "x": "A young boy who runs errands on campus and does other students' chores for money. Years later he works with Wangdu and insists on being called Centimeter now that he's grown up.",
+        "p": {
+         "Played by": "Rahul Kumar"
+        }
+       },
+       {
+        "e": "🚁",
+        "n": "Joy Lobo",
+        "t": "A gifted student whose drone project is dismissed by Virus.",
+        "x": "A gifted, struggling student whose passion is his drone project. His story is the film's starkest picture of the system's pressure.",
+        "p": {
+         "Played by": "Ali Fazal"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "k": "symbols",
+   "label": "Symbols",
+   "e": "🔑",
+   "color": [
+    "#a66d00",
+    "#e9c060"
+   ],
+   "side": "left",
+   "node": {
+    "e": "🔑",
+    "n": "Key symbols",
+    "t": "Recurring objects and phrases with meaning.",
+    "x": "Recurring objects, phrases and images that carry the film's ideas.",
+    "c": [
+     {
+      "e": "🫀",
+      "n": "'All izz well'",
+      "t": "Rancho's mantra for tricking a frightened heart into calm.",
+      "x": "Rancho learned that a village watchman shouting 'All is well' made people feel safe, even though he guarded nothing. Rancho uses the phrase to calm his own heart, and it became the film's catchphrase and a hit song.",
+      "c": [
+       {
+        "e": "🧘",
+        "n": "Calming the heart in crisis",
+        "t": "It doesn't solve the problem, but it gives you courage to face it.",
+        "x": "Rancho says the heart scares easily, so you have to fool it. Saying 'All izz well' doesn't solve the problem, but it gives you the courage to face it."
+       },
+       {
+        "e": "👶",
+        "n": "The baby responds",
+        "t": "During the storm delivery, the chant brings the newborn to life.",
+        "x": "During the storm delivery the newborn seems lifeless until everyone chants 'All izz well' and the baby kicks."
+       }
+      ]
+     },
+     {
+      "e": "🚁",
+      "n": "Joy's quadcopter",
+      "t": "Creativity that the system wouldn't make room for.",
+      "x": "Joy's camera drone stands for student creativity that the institute ignores.",
+      "c": [
+       {
+        "e": "🛠️",
+        "n": "Stifled student innovation",
+        "t": "Virus dismisses the project while Joy's family is in crisis.",
+        "x": "Virus refuses to accept Joy's unfinished project and won't make an exception for his family crisis."
+       },
+       {
+        "e": "🕊️",
+        "n": "Flown by Rancho",
+        "t": "Rancho finishes Joy's drone, but it comes too late for Joy.",
+        "x": "Rancho and the friends finish Joy's drone, but by the time it reaches Joy it's too late."
+       }
+      ]
+     },
+     {
+      "e": "🖊️",
+      "n": "The astronaut pen",
+      "t": "Virus's prize, saved for a student as brilliant as he once was.",
+      "x": "A pen that writes in zero gravity, given to Virus by his own teacher. He kept it for a student who could equal him.",
+      "c": [
+       {
+        "e": "🎁",
+        "n": "Passed to Rancho as respect",
+        "t": "After the storm, Virus hands the pen to Rancho, conceding he was wrong.",
+        "x": "After the storm delivery, Virus hands the pen to Rancho, admitting he was wrong about him."
+       }
+      ]
+     },
+     {
+      "e": "🐦",
+      "n": "The cuckoo bird",
+      "t": "Virus's lecture: the cuckoo pushes other chicks out of the nest, so life is a race to win.",
+      "x": "On the first day Virus explains that the cuckoo never builds a nest. It lays its eggs in other birds' nests, and its chick pushes the others out. For him that proves life is a race where you push others aside to survive."
+     }
+    ]
+   }
+  }
+ ]
+}

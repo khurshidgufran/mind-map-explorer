@@ -1,0 +1,17 @@
+{
+  "name": "mind-map-explorer",
+  "description": "Builds interactive, emoji-labelled mind maps for any topic, with collapsible branches, a details panel, and on-demand explore and ask-Claude nodes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Gufran Khurshid"
+  },
+  "homepage": "https://github.com/khurshidgufran/mind-map-explorer",
+  "license": "MIT",
+  "keywords": [
+    "mind-map",
+    "visualization",
+    "learning",
+    "skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

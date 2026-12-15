@@ -1,0 +1,19 @@
+{
+  "name": "mind-map-explorer",
+  "description": "Interactive mind maps for any topic, by Gufran Khurshid.",
+  "owner": {
+    "name": "Gufran Khurshid"
+  },
+  "plugins": [
+    {
+      "name": "mind-map-explorer",
+      "source": "./plugins/mind-map-explorer",
+      "description": "Builds interactive, emoji-labelled mind maps for any topic, with collapsible branches, a details panel, and on-demand explore and ask-Claude nodes.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Gufran Khurshid"
+      },
+      "category": "productivity"
+    }
+  ]
+}
